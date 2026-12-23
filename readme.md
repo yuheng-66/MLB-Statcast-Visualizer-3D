@@ -7,9 +7,9 @@
 ![FastAPI](https://img.shields.io/badge/Backend-Python%20%2B%20FastAPI%20%2B%20pybaseball-009688?logo=fastapi&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
 
-<p align="center"><img src="assets/demo.png" width="760" alt="MLB Statcast Visualizer 3D — Pitcher vs. Batter Analytics"></p>
+<p align="center"><img src="assets/demo.gif" width="760" alt="MLB Statcast Visualizer 3D — 3D Pitch Trajectory, Strike Zone & Percentile Radar Demo"></p>
 
-🌐 **[Open Live Demo (Vercel)](https://mlb-statcast-visualizer-3-d.vercel.app)**
+🌐 **[Open Live Demo (Vercel)](https://mlb-statcast-visualizer-3-d.vercel.app)** · **[▶ Watch 1280×720 Demo Video (MP4)](assets/demo.mp4)** · **[Live App Screenshot](assets/demo.png)**
 
 ---
 
