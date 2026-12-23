@@ -2,9 +2,12 @@
 
 > **Interactive MLB Statcast analytics platform featuring a real-time 3D pitch trajectory renderer, pitcher-vs-batter matchup dashboards, and league-wide percentile radar charts.**
 
+![CI](https://github.com/yuheng-66/MLB-Statcast-Visualizer-3D/actions/workflows/ci.yml/badge.svg)
 ![React](https://img.shields.io/badge/Frontend-React%20%2B%20Three.js%20%2B%20Tailwind-61DAFB?logo=react&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/Backend-Python%20%2B%20FastAPI%20%2B%20pybaseball-009688?logo=fastapi&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-blue)
+
+<p align="center"><img src="assets/demo.png" width="760" alt="MLB Statcast Visualizer 3D — Pitcher vs. Batter Analytics"></p>
 
 🌐 **[Open Live Demo (Vercel)](https://mlb-statcast-visualizer-3-d.vercel.app)**
 

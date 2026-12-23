@@ -14,11 +14,12 @@ import gc # 引入垃圾回收模組
 
 app = FastAPI()
 
-# --- CORS 中介軟體設定 ---
+# --- CORS Middleware ---
 origins = [
     "http://localhost:5173",
     "http://127.0.0.1:5173",
-    "https://mlb-statcast-visualizer-3d.vercel.app", # 加入您 Vercel 前端的網址
+    "https://mlb-statcast-visualizer-3-d.vercel.app",
+    "https://mlb-statcast-visualizer-3d.vercel.app",
 ]
 app.add_middleware(
     CORSMiddleware,
@@ -27,6 +28,11 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.get("/api/health")
+async def health_check():
+    return {"status": "ok", "service": "mlb-statcast-visualizer-3d"}
 
 # --- 全域快取 ---
 @lru_cache(maxsize=2)
